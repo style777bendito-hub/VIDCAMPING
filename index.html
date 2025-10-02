@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VID CAMPING - Turismo y Aventuras</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; padding: 0;
+      background: #f5f9f6;
+      color: #333;
+    }
+    header {
+      background: #2e7d32;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    header img {
+      max-width: 120px;
+    }
+    nav {
+      background: #1b5e20;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 20px;
+    }
+    h2 {
+      color: #2e7d32;
+    }
+    .paquete {
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      margin: 20px 0;
+      padding: 15px;
+      background: white;
+    }
+    .paquete img {
+      max-width: 100%;
+      border-radius: 10px;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 15px;
+      background: #2e7d32;
+      color: white;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+    footer {
+      background: #1b5e20;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+    }
+    footer a {
+      color: #ffeb3b;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+    .itinerario {
+      margin-top: 10px;
+      padding: 10px;
+      background: #f1f8e9;
+      border-left: 4px solid #2e7d32;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="Logo VID CAMPING">
+    <h1>VID CAMPING</h1>
+    <p>Aventuras, culturas y sabores en la naturaleza</p>
+  </header>
+
+  <nav>
+    <a href="#quienes">Quiénes Somos</a>
+    <a href="#paquetes">Paquetes</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="quienes">
+    <h2>Sobre Nosotros</h2>
+    <p>
+      En <b>VID CAMPING</b> ofrecemos experiencias turísticas únicas en tres líneas principales:
+      <b>Gastronomía</b>, <b>Cultura</b> y <b>Naturaleza</b>. Nuestros paquetes se adaptan
+      para que vivas aventuras inolvidables.
+    </p>
+  </section>
+
+  <section id="paquetes">
+    <h2>Paquetes Turísticos</h2>
+
+    <!-- Ejemplo de un paquete -->
+    <div class="paquete">
+      <h3>Experiencia Cultural en Bogotá</h3>
+      <img src="paquete1.jpg" alt="Experiencia Cultural Bogotá">
+      <p>Un recorrido lleno de historia, cultura y sabores en el corazón de Bogotá.</p>
+      <a class="btn" href="https://wa.me/message/6SR4OA44ZTVJF1" target="_blank">Reservar</a>
+      <button class="btn" onclick="toggleItinerario('itinerario1')">Ver Itinerario</button>
+      <div id="itinerario1" class="itinerario">
+        <ul>
+          <li>8:00 AM - Punto de encuentro y desayuno típico colombiano</li>
+          <li>9:00 AM - Recorrido histórico por la Candelaria</li>
+          <li>10:40 AM - Taller cultural de cerámica</li>
+          <li>12:00 PM - Almuerzo típico bogotano</li>
+          <li>1:25 PM - Visita al Museo del Oro y Museo Nacional</li>
+          <li>4:00 PM - Tiempo libre para artesanía o café</li>
+          <li>5:35 PM - Cierre y regreso</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Aquí puedes copiar y pegar más bloques "paquete" (10 espacios más) -->
+
+  </section>
+
+  <section id="contacto">
+    <h2>Contáctanos</h2>
+    <p>¡Planea tu próxima aventura con nosotros!</p>
+    <p>
+      📞 Teléfono: <a href="tel:+573204367193">3204367193</a><br>
+      📧 Email: <a href="mailto:vidcamping@gmail.com">vidcamping@gmail.com</a><br>
+      📍 Facebook: <a href="https://facebook.com/VIDcampin" target="_blank">VID camping</a><br>
+      📸 Instagram: <a href="https://instagram.com/vidcamping.co" target="_blank">@vidcamping.co</a><br>
+      💬 WhatsApp: <a href="https://wa.me/message/6SR4OA44ZTVJF1" target="_blank">Chatea con nosotros</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 VID CAMPING - Todos los derechos reservados</p>
+  </footer>
+
+  <script>
+    function toggleItinerario(id) {
+      const itinerario = document.getElementById(id);
+      if (itinerario.style.display === "block") {
+        itinerario.style.display = "none";
+      } else {
+        itinerario.style.display = "block";
+      }
+    }
+  </script>
+</body>
+</html>
